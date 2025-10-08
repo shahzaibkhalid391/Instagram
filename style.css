@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-box {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 40px 40px 25px;
+  width: 350px;
+  text-align: center;
+  margin-top: 20px; /* logo aur form ke beech extra space */
+}
+
+.logo {
+  margin-bottom: 25px; /* gap increase */
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 35px 12px 10px;
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.clear-btn,
+.toggle-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #999;
+  cursor: pointer;
+  display: none;
+  user-select: none;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #0078cc;
+  transform: scale(1.02);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.divider div {
+  flex: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.divider p {
+  margin: 0 10px;
+  color: #8e8e8e;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.fb-login {
+  background: none;
+  border: none;
+  color: #385185;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.fb-login img {
+  width: 18px;
+}
+
+.forgot {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #00376b;
+  text-decoration: none;
+}
+
+.signup-box {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  width: 350px;
+  text-align: center;
+  margin-top: 10px;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.signup-box a {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* thanks message */
+.thanks-message {
+  display: none;
+  background-color: #0095f6;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  margin-top: 15px;
+  animation: fadeInOut 2s ease;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}

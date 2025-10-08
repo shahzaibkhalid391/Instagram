@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instagram</title>
+    <link
+      rel="icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+      type="image/png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="login-area">
+        <div class="form-box">
+          <h1 class="logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+              alt="insta logo"
+            />
+          </h1>
+
+          <form id="loginForm" method="POST" action="/login">
+            <div class="input-group">
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Phone number, username, or email"
+                required
+              />
+              <span class="clear-btn" onclick="clearInput('username')"
+                >&times;</span
+              >
+            </div>
+
+            <div class="input-group">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Password"
+                required
+              />
+              <span class="toggle-btn" onclick="togglePassword()">👁️</span>
+            </div>
+
+            <button type="submit">Log In</button>
+
+            <div class="divider">
+              <div></div>
+              <p>OR</p>
+              <div></div>
+            </div>
+
+            <button type="button" class="fb-login">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_(2019).png"
+                alt=""
+              />
+              Log in with Facebook
+            </button>
+            <a href="#" class="forgot">Forgot password?</a>
+          </form>
+        </div>
+
+        <div class="signup-box">
+          <p>Don’t have an account? <a href="#">Sign up</a></p>
+        </div>
+
+        <!-- thanks message -->
+        <div id="thanksMessage" class="thanks-message">
+          Thanks for logging in!
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
